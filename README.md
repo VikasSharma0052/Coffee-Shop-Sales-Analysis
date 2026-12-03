@@ -53,3 +53,5 @@ Based on the charts and metrics in the dashboard, this analysis answers the foll
 Through this project, I worked on turning raw sales data into an interactive dashboard using Microsoft Excel. I practiced using Pivot Tables, Pivot Charts, slicers, and basic DAX measures to track business KPIs and uncover sales patterns.
 
 This project helped me gain practical experience in building a clean, user-friendly dashboard that makes it easy to explore retail sales performance.
+
+Snapshot of Coffee Sales Dashboard: ![Coffee Sales Dashboard Image](Dashboard/Snapshot%20of%20Coffee%20Sales%20Shop.png)
